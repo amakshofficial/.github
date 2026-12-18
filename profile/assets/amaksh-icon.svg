@@ -1,0 +1,107 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="amakshLogoTitle amakshLogoDesc">
+  <title id="amakshLogoTitle">AMAKSH Logo</title>
+  <desc id="amakshLogoDesc">Modern AMAKSH coding and DevOps emblem featuring code angle brackets around an A monogram, CI/CD pipeline pulse, orbital cloud loop, and AI apex spark.</desc>
+
+  <defs>
+    <!-- Deep Cosmic Squircle Background -->
+    <linearGradient id="bgGrad" x1="48" y1="36" x2="464" y2="476" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#131D3B"/>
+      <stop offset="0.55" stop-color="#0B1124"/>
+      <stop offset="1" stop-color="#060914"/>
+    </linearGradient>
+
+    <!-- Ambient Center Glow -->
+    <radialGradient id="centerGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 252) rotate(90) scale(195)">
+      <stop stop-color="#6366F1" stop-opacity="0.34"/>
+      <stop offset="0.55" stop-color="#22D3EE" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#0B1124" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Outer Rim Gradient -->
+    <linearGradient id="rimGrad" x1="40" y1="40" x2="472" y2="472" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#818CF8"/>
+      <stop offset="0.5" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#F5B731"/>
+    </linearGradient>
+
+    <!-- Left Blade of A -->
+    <linearGradient id="leftBlade" x1="150" y1="125" x2="256" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C7D2FE"/>
+    </linearGradient>
+
+    <!-- Right Blade of A -->
+    <linearGradient id="rightBlade" x1="256" y1="125" x2="362" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset="0.55" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+
+    <!-- Code Angle Brackets -->
+    <linearGradient id="bracketLeft" x1="68" y1="175" x2="132" y2="335" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="bracketRight" x1="380" y1="175" x2="444" y2="335" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+
+    <!-- CI/CD Pipeline Pulse (Emerald -> Gold -> Rose) -->
+    <linearGradient id="pulseGrad" x1="168" y1="308" x2="344" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="0.55" stop-color="#F5B731"/>
+      <stop offset="1" stop-color="#FB7185"/>
+    </linearGradient>
+
+    <!-- Gold AI Spark -->
+    <linearGradient id="sparkGrad" x1="256" y1="52" x2="256" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FEF08A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+
+    <!-- DevOps Orbital Loop -->
+    <linearGradient id="orbitGrad" x1="92" y1="370" x2="420" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="0.5" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#F5B731"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Squircle -->
+  <rect x="24" y="24" width="464" height="464" rx="116" fill="url(#bgGrad)"/>
+  <rect x="24" y="24" width="464" height="464" rx="116" fill="url(#centerGlow)"/>
+  <rect x="28" y="28" width="456" height="456" rx="112" stroke="url(#rimGrad)" stroke-width="8" stroke-opacity="0.85"/>
+
+  <!-- Subtle Terminal Window Dots (Top-Left) -->
+  <circle cx="88" cy="78" r="7" fill="#FB7185" fill-opacity="0.85"/>
+  <circle cx="112" cy="78" r="7" fill="#F5B731" fill-opacity="0.85"/>
+  <circle cx="136" cy="78" r="7" fill="#34D399" fill-opacity="0.85"/>
+
+  <!-- Code Angle Brackets <  > Framing the Monogram -->
+  <path d="M126 192L68 256L126 320" stroke="url(#bracketLeft)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M386 192L444 256L386 320" stroke="url(#bracketRight)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- DevOps Pipeline Arc & Nodes (Bottom) -->
+  <path d="M108 388C152 426 360 426 404 388" stroke="url(#orbitGrad)" stroke-width="8" stroke-linecap="round" stroke-dasharray="14 14"/>
+  <circle cx="108" cy="388" r="10" fill="#34D399"/>
+  <circle cx="256" cy="416" r="10" fill="#22D3EE"/>
+  <circle cx="404" cy="388" r="10" fill="#F5B731"/>
+
+  <!-- Monogram 'A' Left & Right Faceted Blades -->
+  <path d="M148 366L236 144C241 132 248 126 256 126V196L196 366H148Z" fill="url(#leftBlade)"/>
+  <path d="M256 126C264 126 271 132 276 144L364 366H316L256 196V126Z" fill="url(#rightBlade)"/>
+
+  <!-- Inner Peak Cutout -->
+  <path d="M256 174L222 268H290L256 174Z" fill="#0B1124" fill-opacity="0.52"/>
+
+  <!-- CI/CD Pipeline / Waveform Crossbar with Stage Nodes -->
+  <path d="M178 302L232 256L272 284L336 228" stroke="url(#pulseGrad)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="178" cy="302" r="9" fill="#ECFDF5"/>
+  <circle cx="232" cy="256" r="8" fill="#FEF08A"/>
+  <circle cx="336" cy="228" r="9" fill="#FFF1F2"/>
+
+  <!-- AI 4-Point Spark Above Apex -->
+  <path d="M256 50L263.5 72.5L286 80L263.5 87.5L256 110L248.5 87.5L226 80L248.5 72.5L256 50Z" fill="url(#sparkGrad)"/>
+  <circle cx="256" cy="80" r="5" fill="#FFFFFF"/>
+</svg>

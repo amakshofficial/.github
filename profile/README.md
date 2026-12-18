@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="AMAKSH: Android apps, web platforms, AI and cloud, built end to end" width="100%"/>
 
-**We design, build and run software for businesses and everyday people: private Android apps, full-stack web platforms, AI automation and cloud infrastructure.**
+**We design, build and run software for businesses and everyday people: private Android apps, full-stack web platforms, AI automation, cloud infrastructure, video and social media, and the work that keeps it all running.**
 
 [![Website](https://img.shields.io/badge/amaksh.com-Visit-5c6ef5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amaksh.com)
 [![Hiring](https://img.shields.io/badge/We're_hiring-7_roles-34d399?style=for-the-badge&logo=rocket&logoColor=0a0f1e)](https://amaksh.com/careers.html)
@@ -50,6 +50,57 @@
       <h3>🚀 SEO &amp; performance</h3>
       Faster pages, better Core Web Vitals and search visibility that brings in real leads.
       <br/><br/><a href="https://amaksh.com/seo-services.html">SEO services →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🎬 Video editing</h3>
+      YouTube videos, product launch films, app demos and brand stories, with colour grading, clean audio and motion titles.
+      <br/><br/><a href="https://amaksh.com/video-editing.html">Video editing →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>📲 Reels &amp; Shorts</h3>
+      Instagram Reels, YouTube Shorts and vertical ads with strong hooks, animated captions and sound design.
+      <br/><br/><a href="https://amaksh.com/reels-shorts-editing.html">Reels &amp; Shorts editing →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>📣 Social media</h3>
+      Monthly content plans, posts, carousels, reels, captions, scheduling and reports.
+      <br/><br/><a href="https://amaksh.com/social-media-management.html">Social media management →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>📍 Local SEO</h3>
+      Google Business Profile, local pages, listings and reviews, so nearby customers find you.
+      <br/><br/><a href="https://amaksh.com/local-seo.html">Local SEO →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🛠️ Website care</h3>
+      Hosting, backups, security updates, uptime monitoring and monthly changes.
+      <br/><br/><a href="https://amaksh.com/website-care.html">Website care plans →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>▶️ Play Store publishing</h3>
+      Play Console setup, signed releases, policy forms, store listings and ASO.
+      <br/><br/><a href="https://amaksh.com/play-store-publishing.html">Play Store publishing →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🛡️ Security audits</h3>
+      Leaked keys, injection flaws, outdated packages and access control, with a ranked fix list.
+      <br/><br/><a href="https://amaksh.com/security-audit.html">Security &amp; code audits →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>💬 Not sure where to start?</h3>
+      Tell us what you need and we'll suggest the right mix of services.
+      <br/><br/><a href="mailto:support@amaksh.com">support@amaksh.com →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🤝 Hire us</h3>
+      Work with us directly or through Upwork, Fiverr or Freelancer.
+      <br/><br/><a href="https://amaksh.com/hire-us.html">Ways to hire us →</a>
     </td>
   </tr>
 </table>

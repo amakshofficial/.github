@@ -142,8 +142,8 @@ Our own Android apps are ad-free, need no account to start, and keep your data o
 
 | Project | What it is | Built with |
 | :--- | :--- | :--- |
-| 🧪 **[PathogenCare](https://amaksh.com/pathogencare.html)** | Diagnostic lab management for pathology labs, clinics and hospitals: 500+ tests, patient histories, branded PDF reports, GST billing and role-based dashboards. | Django · PostgreSQL |
-| 🏫 **[SchoolERP](https://amaksh.com/schoolerp.html)** *(in development)* | All-in-one ERP for schools and colleges: admissions, attendance, exams, fees, payroll, library and a parent mobile app. | Full stack · Android |
+| 🏥 **[Medilo](https://amaksh.com/medilo.html)** | Clinic and pathology lab software that works offline: OPD tokens on a waiting-room TV, digital prescriptions, lab results with flags and signed PDF reports. Free download for Windows, Mac and Android. | Bun · TypeScript · SQLite |
+| 🔔 **[Notebell](https://amaksh.com/notebell.html)** *(early access, [live demo](https://notebell.amaksh.com))* | School office software that works offline: admissions, fee receipts with UPI, attendance on teachers' phones, and TC / Bonafide certificates. | Bun · TypeScript · SQLite · Android |
 | ☁️ **AMAKSH Cloud** | Production CI/CD, Docker orchestration, hardened Nginx and scalable AWS infrastructure for zero-downtime deployments. | AWS · Docker · GitHub Actions · Nginx |
 
 Have a project in mind? Email **[support@amaksh.com](mailto:support@amaksh.com)** or use the form at **[amaksh.com](https://amaksh.com/#contact)**.
